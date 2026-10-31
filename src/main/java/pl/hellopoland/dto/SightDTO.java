@@ -20,6 +20,11 @@ public class SightDTO extends ImagedDTO {
   public List<AgreementDTO> agreements;
   public Boolean published;
   public Boolean blocked;
+  // Optional ISO dates (yyyy-MM-dd); active is calculated in Europe/Warsaw.
+  public Boolean seasonallyClosed;
+  public String seasonalClosureFrom;
+  public String seasonalClosureTo;
+  public Boolean seasonalClosureActive;
   public Integer minPrice;
   public Integer minDiscountPrice;
   public String defaultLanguage;

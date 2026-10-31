@@ -24,6 +24,11 @@ public class SightEventDTO extends ImagedDTO {
   public FileDescriptorDTO pdfAttachment;
   public Boolean published;
   public Boolean blocked;
+  // Optional ISO dates (yyyy-MM-dd); active is calculated in Europe/Warsaw.
+  public Boolean seasonallyClosed;
+  public String seasonalClosureFrom;
+  public String seasonalClosureTo;
+  public Boolean seasonalClosureActive;
   public String partnerAffiliateCode;
   public String defaultLanguage;
   public Set<String> availableLanguageVersions;
