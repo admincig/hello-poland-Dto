@@ -7,6 +7,8 @@ public class SightDTO extends ImagedDTO {
 
   public Long id;
   public String name;
+  /** Read-only URL of the optional, language-independent sight logo. */
+  public String logoUrl;
   public String lead;
   public String description;
   public Float score;

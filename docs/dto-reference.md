@@ -610,24 +610,25 @@ Deklaracja: `public class SightEventDTO extends ImagedDTO`.
 | `pdfAttachment` | `FileDescriptorDTO` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L24) |
 | `published` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L25) |
 | `blocked` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L26) |
-| `seasonallyClosed` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L28) |
-| `seasonalClosureFrom` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L29) |
-| `seasonalClosureTo` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L30) |
-| `seasonalClosureActive` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L31) |
-| `partnerAffiliateCode` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L32) |
-| `defaultLanguage` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L33) |
-| `availableLanguageVersions` | `Set<String>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L34) |
-| `language` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L35) |
-| `promotion` | `Integer` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L36) |
-| `promoted` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L37) |
-| `partnerId` | `Long` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L38) |
-| `partnerName` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L39) |
-| `sightId` | `Long` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L40) |
-| `sightName` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L41) |
-| `categories` | `Set<CategoryDTO>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L42) |
-| `tags` | `Set<TagDTO>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L43) |
-| `similar` | `List<SightEventDTO>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L44) |
-| `favourite` | `boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L45) |
+| `googleExportEnabled` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L28) |
+| `seasonallyClosed` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L30) |
+| `seasonalClosureFrom` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L31) |
+| `seasonalClosureTo` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L32) |
+| `seasonalClosureActive` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L33) |
+| `partnerAffiliateCode` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L34) |
+| `defaultLanguage` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L35) |
+| `availableLanguageVersions` | `Set<String>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L36) |
+| `language` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L37) |
+| `promotion` | `Integer` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L38) |
+| `promoted` | `Boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L39) |
+| `partnerId` | `Long` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L40) |
+| `partnerName` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L41) |
+| `sightId` | `Long` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L42) |
+| `sightName` | `String` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L43) |
+| `categories` | `Set<CategoryDTO>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L44) |
+| `tags` | `Set<TagDTO>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L45) |
+| `similar` | `List<SightEventDTO>` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L46) |
+| `favourite` | `boolean` | [SightEventDTO.java](../src/main/java/pl/hellopoland/dto/SightEventDTO.java#L47) |
 
 ## SightEventPriceDTO
 

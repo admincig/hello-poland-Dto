@@ -24,6 +24,8 @@ public class SightEventDTO extends ImagedDTO {
   public FileDescriptorDTO pdfAttachment;
   public Boolean published;
   public Boolean blocked;
+  // HP export selection; null on update preserves the stored value.
+  public Boolean googleExportEnabled;
   // Optional ISO dates (yyyy-MM-dd); active is calculated in Europe/Warsaw.
   public Boolean seasonallyClosed;
   public String seasonalClosureFrom;

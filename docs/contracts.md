@@ -12,6 +12,10 @@ Sprawdzono lokalne źródła 31.10.2026. Dokument opisuje strukturę biblioteki,
 
 DTO używają m.in. publicznych pól. Ich nazwy i typy są częścią kontraktu JSON odbiorców. Zmiana klasy bez zmiany endpointu również może zmienić zachowanie API.
 
+## Flaga E2G
+
+Aktualizacja 2.11.2026: od wersji **1.3.20** `SightEventDTO.googleExportEnabled` (`Boolean`) jest informacyjną flagą E2G, przechowywaną wyłącznie w HP. `true` oznacza wybór do zakresu eksportu, `false` wyłączenie; nowa oferta ma domyślnie `false`. Pominięcie pola lub `null` przy aktualizacji zachowuje ustawienie. Flaga jest wspólna dla tłumaczeń, niezależna od sprzedaży i pomijana w żądaniach HP → HT. Nie oznacza wykonania eksportu. [Opis techniczny](technical.md#e2g--kontrakt-od-1320).
+
 ## Przykład: zamknięcie sezonowe
 
 [SightDTO](../src/main/java/pl/hellopoland/dto/SightDTO.java) i [SightEventDTO](../src/main/java/pl/hellopoland/dto/SightEventDTO.java) zawierają:
@@ -35,8 +39,12 @@ Biblioteka deklaruje pola. Walidacja dat i obliczenie aktywności w `Europe/Wars
 
 ## Zależności odbiorców
 
-W dniu przeglądu POM backendu HP wskazuje DTO **1.3.19**, a POM HT **1.3.15**. Są to wersje zadeklarowane w kodzie; nie dowodzą wersji wdrożonej. Nie ujednolicamy ich automatycznie bez sprawdzenia potrzeb obu aplikacji.
+Po aktualizacji E2G 2.11.2026 POM backendu HP wskazuje DTO **1.3.20**. HT nie wymaga aktualizacji w ramach tej zmiany. Są to informacje o źródłach, nie dowód wersji wdrożonych.
 
 ## Ograniczenia weryfikacji
 
-Nie znaleziono katalogu testów `src/test` w tym module. Przegląd dokumentacji nie obejmował publikacji Maven, budowania ani potwierdzenia dostępności artefaktu w zdalnym repozytorium.
+Nie znaleziono katalogu testów `src/test` w tym module. 2.11.2026 zbudowano i zainstalowano `1.3.20` w lokalnym repozytorium Maven. Nie publikowano artefaktu zdalnie. Weryfikacja E2G opiera się na testach backendu HP.
+
+## Logo obiektu od 1.3.21
+
+`SightDTO.logoUrl` zawiera adres PNG albo pozostaje puste. Zmiana zdjęcia i galerii nie modyfikuje logo. Helpdesk zapisuje je osobno przez `PUT /helpdesk/sights/{id}/logo` i usuwa przez `DELETE` pod tym samym adresem.
